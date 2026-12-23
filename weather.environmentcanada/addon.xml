@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="weather.environmentcanada" name="Environment Canada" version="1.1.2" provider-name="Jack Cheung">
+<addon id="weather.environmentcanada" name="Environment Canada" version="1.1.3" provider-name="Jack Cheung">
 	<requires>
 		<import addon="xbmc.python" version="3.0.0"/>
 	</requires>
@@ -13,7 +13,7 @@
 		<license>MIT</license>
 		<source>https://github.com/jackcsk/kodi-weather-eccc</source>
 		<website>https://github.com/jackcsk/kodi-weather-eccc</website>
-		<news>v1.1.2: when a refresh fails, publish an "Unavailable" property ("Weather unavailable since 3:55 PM") that the slideshow overlay shows instead of an empty panel.</news>
+		<news>v1.1.3: special weather statements show the headline from the matching ECCC alert (e.g. "Brief freezing rain possible late Thursday.") instead of the city page title.</news>
 		<assets>
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>

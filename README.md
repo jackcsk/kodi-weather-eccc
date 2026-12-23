@@ -102,9 +102,10 @@ updating, and `tools/build_zip.py` puts it in the zip's file name.
 
 1. In `addon.xml`, raise `version` (e.g. `1.1.0` → `1.2.0`) and replace the `<news>` text with what
    changed.
-2. Commit, then tag and push the tag with the same version and a `v` prefix:
+2. Commit on a branch, open a pull request and squash merge it; `main` only takes changes through pull
+   requests. Then tag the merged commit with the same version and a `v` prefix, and push the tag:
    ```sh
-   git tag v1.2.0 && git push origin main v1.2.0
+   git switch main && git pull && git tag -s v1.2.0 -m v1.2.0 && git push origin v1.2.0
    ```
 3. GitHub Actions runs the tests and the add-on checker, checks that the tag matches `addon.xml`, builds
    the zip and publishes a GitHub release with it attached. If any check fails, nothing is published.

@@ -7,7 +7,7 @@ the slideshow:
 - today's high and low, chance of precipitation
 - temperatures 1, 4 and 8 hours ahead
 - the selected location, e.g. `Markham, ON`
-- active weather alerts, in orange
+- active weather alerts, in orange, scrolling sideways when too long for the panel
 - when the add-on can't fetch the weather, a short panel saying since when, e.g.
   `Weather unavailable since 3:55 PM`
 

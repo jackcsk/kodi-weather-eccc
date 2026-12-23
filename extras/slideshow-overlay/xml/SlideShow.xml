@@ -213,7 +213,7 @@
 				<label>$INFO[Window(weather).Property(Location)]</label>
 				<visible>String.IsEmpty(Window(weather).Property(Unavailable))</visible>
 			</control>
-			<control type="label">
+			<control type="fadelabel">
 				<left>20</left>
 				<top>285</top>
 				<width>800</width>
